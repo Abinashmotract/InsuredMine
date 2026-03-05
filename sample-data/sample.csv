@@ -1,0 +1,5 @@
+agent_name,first_name,dob,address,phone_number,state,zip_code,email,gender,user_type,account_name,category_name,company_name,policy_number,policy_start_date,policy_end_date
+John Smith,Jane Doe,1990-05-15,123 Main St,555-1234,CA,90210,jane.doe@example.com,Female,Individual,Personal Auto,Auto,State Farm,POL-001,2024-01-01,2025-01-01
+John Smith,Jane Doe,1990-05-15,123 Main St,555-1234,CA,90210,jane.doe@example.com,Female,Individual,Personal Auto,Home,Allstate,POL-002,2024-02-15,2025-02-15
+Jane Smith,Bob Wilson,1985-08-20,456 Oak Ave,555-5678,TX,75001,bob.wilson@example.com,Male,Business,Commercial,Commercial,Travelers,POL-003,2024-03-01,2025-03-01
+John Smith,Alice Brown,1992-11-10,789 Pine Rd,555-9012,NY,10001,alice.brown@example.com,Female,Individual,Personal Auto,Life,MetLife,POL-004,2024-04-10,2025-04-10
