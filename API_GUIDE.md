@@ -1,40 +1,10 @@
 # InsuredMine – Complete API Guide & Explanation
 
-## Table of Contents
-1. [Project Overview](#project-overview)
-2. [File Structure](#file-structure)
-3. [MongoDB Collections](#mongodb-collections)
-4. [How Each Component Works](#how-each-component-works)
-5. [API Reference with cURL](#api-reference-with-curl)
-
----
-
 ## Project Overview
 
 This is a Node.js/Express application that manages insurance data: agents, users, accounts, policy categories (LOB), carriers, and policies. It supports file uploads via worker threads, policy search, aggregation, CPU monitoring with auto-restart, and scheduled message insertion.
 
 **Tech Stack:** Express, MongoDB (Mongoose), Worker Threads, Multer, XLSX, CSV-parse, node-cron
-
----
-
-## File Structure
-
-```
-InsuredMine/
-├── config/database.js      → MongoDB connection
-├── models/                 → Mongoose schemas (Agent, User, Account, LOB, Carrier, Policy, etc.)
-├── controllers/            → Business logic for upload, policy, scheduled message
-├── routes/                 → Express route definitions
-├── middleware/upload.js    → Multer config for file uploads
-├── workers/                → Worker thread for processing XLSX/CSV
-├── services/               → CPU monitor & message scheduler
-├── sample-data/sample.csv → Sample data for upload testing
-└── src/
-    ├── app.js              → Express app setup
-    ├── server.js           → Starts server, DB, CPU monitor, scheduler
-    └── launcher.js         → Parent process that restarts server on exit (for CPU restart)
-```
-
 ---
 
 ## MongoDB Collections
@@ -271,17 +241,3 @@ curl -X POST http://localhost:3000/api/scheduled-messages \
   -H "Content-Type: application/json" \
   -d '{"message": "Test scheduled msg", "day": 4, "time": "14:00"}'
 ```
-
----
-
-## Day Reference for Scheduled Messages
-
-| day | Day of Week |
-|-----|-------------|
-| 0   | Sunday      |
-| 1   | Monday      |
-| 2   | Tuesday     |
-| 3   | Wednesday   |
-| 4   | Thursday    |
-| 5   | Friday      |
-| 6   | Saturday    |
